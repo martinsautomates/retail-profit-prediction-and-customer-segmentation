@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+outputs/
+*.csv
+!data/Synthetic_Retail_Sales.csv
+*.pkl
+*.joblib
+*.zip
